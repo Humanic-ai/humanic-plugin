@@ -11,9 +11,5 @@
   "homepage": "https://humanic.gitbook.io/humanic/getting-started-with-humanic/humanic-mcp-server",
   "repository": "https://github.com/Humanic-ai/humanic-plugin",
   "license": "MIT",
-  "keywords": ["email", "email-marketing", "campaigns", "cohorts", "analytics", "mcp"],
-  "documentationUrl": "https://humanic.gitbook.io/humanic/getting-started-with-humanic/humanic-mcp-server",
-  "supportUrl": "mailto:support@humanic.ai",
-  "privacyPolicyUrl": "https://humanic.ai/privacy",
-  "termsOfServiceUrl": "https://humanic.ai/terms"
+  "keywords": ["email", "email-marketing", "campaigns", "cohorts", "analytics", "mcp"]
 }
