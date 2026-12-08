@@ -27,9 +27,7 @@
       "Show my Humanic organization and available cohorts.",
       "Draft a campaign for one of my cohorts and let me review it.",
       "Summarize analytics for my most recent campaign."
-    ],
-    "composerIcon": "./assets/icon-512.png",
-    "logo": "./assets/icon-512.png"
+    ]
   }
 }
 
