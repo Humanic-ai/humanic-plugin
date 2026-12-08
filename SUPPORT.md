@@ -1,7 +1,7 @@
 # Humanic Plugin Support
 
 - Email: support@humanic.ai
-- Docs: https://docs.humanic.ai
+- Docs: https://humanic.gitbook.io/humanic/getting-started-with-humanic/humanic-mcp-server
 - Issues with the MCP connection (sign-in, tools not loading): email us with your client (Cursor, Claude, ChatGPT, etc.) and the time it happened.
 
 ## Troubleshooting
