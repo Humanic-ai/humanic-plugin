@@ -5,15 +5,15 @@
   "description": "Plan, draft, review, and analyze AI-powered email marketing campaigns and cohorts in Humanic. Includes a guided workflow that never sends real emails without explicit confirmation.",
   "author": {
     "name": "Humanic",
+    "email": "support@humanic.ai",
     "url": "https://humanic.ai"
   },
-  "homepage": "https://humanic.ai",
+  "homepage": "https://humanic.gitbook.io/humanic/getting-started-with-humanic/humanic-mcp-server",
   "repository": "https://github.com/Humanic-ai/humanic-plugin",
   "license": "MIT",
   "keywords": ["email", "email-marketing", "campaigns", "cohorts", "analytics", "mcp"],
-  "icon": "./assets/icon-512.png",
-  "documentationUrl": "https://docs.humanic.ai",
-  "supportUrl": "https://github.com/Humanic-ai/humanic-plugin/blob/main/SUPPORT.md",
+  "documentationUrl": "https://humanic.gitbook.io/humanic/getting-started-with-humanic/humanic-mcp-server",
+  "supportUrl": "mailto:support@humanic.ai",
   "privacyPolicyUrl": "https://humanic.ai/privacy",
   "termsOfServiceUrl": "https://humanic.ai/terms"
 }

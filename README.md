@@ -136,7 +136,7 @@ The plugin stores nothing itself. Your AI client sends tool requests to Humanic'
 ## Support
 
 - Email: support@humanic.ai
-- Docs: https://docs.humanic.ai
+- Docs: https://humanic.gitbook.io/humanic/getting-started-with-humanic/humanic-mcp-server
 - Troubleshooting: [SUPPORT.md](SUPPORT.md)
 
 ## License
