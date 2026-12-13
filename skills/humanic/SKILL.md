@@ -37,7 +37,7 @@ Writes (confirm with the user first):
 
 ### 2. Draft
 - Create the draft with `create_campaign` (after confirmation). Add steps with `name`, a delay (`delay` plus `unit`: minute, hour, day, or week), and `mjml_content`.
-- Revise step content with `update_step_content`, and campaign settings (name, sender, and so on) with `update_campaign`, only when the user asks.
+- Revise step content with `update_step_content`, and campaign fields (name, sender, and so on) with `update_campaign`, only when the user asks.
 - If the user wants a new or changed audience, propose the cohort definition first, then call `create_cohort` or `update_cohort` after they agree.
 - Tell the user the campaign is a draft and nothing has been sent.
 

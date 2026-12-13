@@ -1,13 +1,13 @@
 # Humanic plugin
 
-Connect an AI agent to Humanic, an AI email marketing platform for campaigns, cohorts, and analytics. This plugin bundles two things:
+Connect your AI assistant to Humanic, an AI email marketing platform for campaigns, cohorts, and analytics. This plugin bundles two things:
 
-- A hosted MCP server connection over streamable HTTP. Sign in with your Humanic account via OAuth when your client connects.
-- A skill that teaches the agent a safe workflow: inspect your organization, choose a cohort, draft a campaign, review it with you, and activate it only after you explicitly confirm.
+- A hosted MCP server connection over a streamable remote transport. Sign in with your Humanic account via OAuth when your client connects.
+- A skill that teaches a safe workflow: inspect your organization, choose a cohort, draft a campaign, review it with you, and activate it only after you explicitly confirm.
 
 ## What is Humanic?
 
-Humanic is an AI email marketing platform for ecommerce and Shopify brands. It helps you group customers into cohorts (segments), write email campaigns made of one or more steps, and measure how those campaigns perform (sends, opens, clicks, and conversions). This plugin brings that work into your AI client. You can ask the agent to look at your organization, pick or build a cohort, draft a campaign, revise the email content, and pull campaign analytics, all through Humanic's hosted MCP server.
+Humanic is an AI email marketing platform for ecommerce and Shopify brands. It helps you group customers into cohorts (segments), write email campaigns made of one or more steps, and measure how those campaigns perform (sends, opens, clicks, and conversions). This plugin brings that work into your AI client. You can ask your assistant to look at your organization, pick or build a cohort, draft a campaign, revise the email content, and pull campaign analytics, all through Humanic's hosted MCP server.
 
 The plugin itself contains no executable code. It only contains the skill instructions and a pointer to the hosted MCP server.
 
@@ -17,26 +17,26 @@ The plugin itself contains no executable code. It only contains the skill instru
 | --- | --- |
 | Claude plugin manifest | Metadata for Claude and Claude Code |
 | Cursor and Codex plugin manifests | Optional manifests for other supported clients |
-| MCP server configuration | Remote Humanic MCP endpoint (streamable HTTP) |
-| Agent skill | Guided, confirm-before-send workflow for the agent |
+| MCP server configuration | Remote Humanic MCP endpoint |
+| Humanic skill | Guided, confirm-before-send workflow |
 | Privacy and support docs | How data flows and how to get help |
 | License | MIT license |
 
 ## Requirements
 
 - A Humanic account.
-- An AI client that supports remote MCP servers over streamable HTTP with OAuth (for example Claude, Claude Code, Cursor, or Codex).
+- An AI client that supports remote MCP servers with OAuth (for example Claude, Claude Code, Cursor, or Codex).
 
 ## Sign in with OAuth
 
-The server uses OAuth 2.0 (authorization code with PKCE and dynamic client registration). You don't need to create or paste an API key.
+The server uses OAuth 2.0 (authorization code with PKCE and dynamic client registration). You do not need to create or paste a manual token.
 
-1. Install or enable the Humanic plugin from the Claude plugin directory (or load the plugin bundle in a supported client).
+1. Add the Humanic plugin from the Claude plugin directory (or enable the plugin bundle in a supported client).
 2. When the client connects to Humanic's hosted MCP server, it opens Humanic's sign-in page.
 3. Sign in with your Humanic account, review the consent screen, and click **Allow**.
-4. The agent can now use the Humanic tools for the organization tied to that account.
+4. Your assistant can now use the Humanic tools for the organization tied to that account.
 
-If sign-in loops or tools start returning authorization errors, remove the Humanic connection and add it again to restart OAuth. See [SUPPORT.md](SUPPORT.md).
+If sign-in loops or tools start returning authorization errors, remove the Humanic connection and add it again to restart OAuth. See the Support section in this repository.
 
 ## Tools
 
@@ -71,18 +71,18 @@ Campaign status only changes through `activate_campaign`, `pause_campaign`, and 
 
 ## Safety
 
-- **Campaigns send only after you explicitly confirm.** `create_campaign` creates a draft and sends nothing. `activate_campaign` starts sending real email, so the skill tells the agent to show you the campaign and wait for your explicit yes before calling it.
-- The agent also confirms with you before other writes: editing a campaign or its step content, creating or changing a cohort, and pausing or completing a campaign.
+- **Campaigns send only after you explicitly confirm.** `create_campaign` creates a draft and sends nothing. `activate_campaign` starts sending real email, so the skill tells your assistant to show you the campaign and wait for your explicit yes before calling it.
+- Your assistant also confirms with you before other writes: editing a campaign or its step content, creating or changing a cohort, and pausing or completing a campaign.
 - The plugin only reaches Humanic's hosted MCP server. It runs nothing on your machine.
 
 ## Privacy
 
-The plugin stores nothing itself. Your AI client sends tool requests to Humanic's hosted MCP server over OAuth. See [PRIVACY.md](PRIVACY.md).
+The plugin stores nothing itself. Your AI client sends tool requests to Humanic's hosted MCP server over OAuth. See the Privacy section in this repository.
 
 ## Support
 
-See [SUPPORT.md](SUPPORT.md).
+See the Support section in this repository.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See the LICENSE file in this repository.
