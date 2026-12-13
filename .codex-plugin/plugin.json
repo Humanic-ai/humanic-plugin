@@ -11,7 +11,7 @@
   "license": "MIT",
   "keywords": ["email", "email-marketing", "campaigns", "cohorts", "analytics", "mcp"],
   "skills": "./skills/",
-  "mcpServers": "./.mcp.json",
+  "mcpServers": "./humanic-mcp.json",
   "interface": {
     "displayName": "Humanic",
     "shortDescription": "Email campaigns and cohorts",
