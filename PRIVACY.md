@@ -2,7 +2,7 @@
 
 This plugin contains only instructions (a skill) and a pointer to Humanic's hosted MCP server. It does not run any code on your machine and stores nothing itself.
 
-When you use it, your AI client sends tool requests and the data they contain (for example campaign content, cohort definitions, and analytics requests) to Humanic's hosted MCP service. The connection is authenticated with OAuth: you sign in with your Humanic account on Humanic's sign-in page and approve access on the consent screen. The plugin does not collect or store your credentials or access tokens, and it does not send data to any other service.
+When you use it, your AI client sends tool requests and the data they contain (for example campaign content, cohort definitions, and analytics requests) to Humanic's hosted MCP service. The connection is authenticated with OAuth: you sign in with your Humanic account on Humanic's sign-in page and approve access on the consent screen. The plugin does not collect or store your OAuth tokens or sign-in data, and it does not send data to any other service.
 
 The data the MCP server receives is data in your Humanic organization, and Humanic handles it under the Humanic Privacy Policy (last updated May 2025). In summary, that policy says:
 
@@ -18,4 +18,4 @@ Your AI client (Claude, Claude Code, Cursor, Codex, or another client) also hand
 
 ## Contact
 
-For privacy questions, contact Humanic through the support options in the Humanic app or on the Humanic website. For help with the plugin, see [SUPPORT.md](SUPPORT.md).
+For privacy questions, contact Humanic through the support options in the Humanic app or on the Humanic website. For help with the plugin, see the Support section in this repository.
